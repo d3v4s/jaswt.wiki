@@ -10,7 +10,7 @@
   * [ViewerColorCanvas](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
 
 * ### Label
-  * [ViewColorLabel] view RGB color with Label
+  * [ViewColorLabel](https://github.com/d3v4s/jaswt/wiki/Class-ViewColorLabel)
 
 * ### Listener Selection
   * [CloserShellSelectionAdpter](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
