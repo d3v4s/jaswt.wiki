@@ -24,5 +24,4 @@ Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
 
 
 ## [Exceptions](https://github.com/d3v4s/jaswt/wiki/Exceptions)
-* [FileException](https://github.com/d3v4s/jaswt/wiki/Exceptions#fileexception)
-* [NetworkExcepiton](https://github.com/d3v4s/jaswt/wiki/Exceptions#networkexcepiton)
+* [ParameterException](https://github.com/d3v4s/jaswt/wiki/Exceptions#parameterexception)

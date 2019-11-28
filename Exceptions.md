@@ -1,22 +1,12 @@
 # Exceptions
 
-* [FileException](#fileexception)
-* [NetworkExcepiton](#networkexcepiton)
+* [ParameterException](#parameterexception)
 
-## FileException
+## ParameterException
 
-> Package [jutilas.exception](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/exception)  
-> File [FileException.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/exception/FileException.java)
+> Package [jaswt.exception](https://github.com/d3v4s/jaswt/tree/master/jaswt/src/jaswt/exception)  
+> File [ParameterException.java](https://github.com/d3v4s/jaswt/blob/master/jaswt/src/jaswt/exception/ParameterException.java)
 
-This exception is thrown in case of errors with files.
-
-***
-
-## NetworkExcepiton
-
-> Package [jutilas.exception](https://github.com/d3v4s/jutilas/tree/master/jutilas/src/jutilas/exception)  
-> File [NetworkExcepiton.java](https://github.com/d3v4s/jutilas/blob/master/jutilas/src/jutilas/exception/NetworkExcepiton.java)
-
-This exception is thrown in case of errors on network.
+This exception is thrown in case of the attribute passed is wrong.
 
 ***
