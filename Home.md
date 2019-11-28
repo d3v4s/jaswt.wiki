@@ -14,13 +14,13 @@ Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
   * [ViewerColorCanvas](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
 
 * ### Label
-  * [ViewColorLabel] view RGB color with Label
+  * [ViewColorLabel](https://github.com/d3v4s/jaswt/wiki/Class-ViewColorLabel)
 
 * ### Listener Selection
-  * [CloserShellSelectionAdpter](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
-  * [DisablerControlSelctionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
-  * [LuncherFileExplorerSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
-  * [LuncherSelectPathSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
+  * [CloserShellSelectionAdpter](https://github.com/d3v4s/jaswt/wiki/Class-CloserShellSelectionAdpter)
+  * [DisablerControlSelctionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-DisablerControlSelctionAdapter)
+  * [LuncherFileExplorerSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-LuncherFileExplorerSelectionAdapter)
+  * [LuncherSelectPathSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-LuncherSelectPathSelectionAdapter)
 
 
 ## [Exceptions](https://github.com/d3v4s/jaswt/wiki/Exceptions)
