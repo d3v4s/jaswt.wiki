@@ -18,19 +18,12 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
     * [Map&lt;String, Text&gt; createTexts(int x, int y, int[] width, int height, int space, Composite compositeParent, String[] keyMapList, int textStyle, CreateContentsDirection createContentsDirection)](#mapstring-text-createtextsint-x-int-y-int-width-int-height-int-space-composite-compositeparent-string-keymaplist-int-textstyle-createcontentsdirection-createcontentsdirection)
     * [Map&lt;String, Button&gt; createButtons(String[] textsList, int x, int y, int width, int height, int space, Composite compositeParent, SelectionListener[] selectListenerList, String[] keyMapList, CreateContentsDirection createContentsDirection)](#mapstring-button-createbuttonsstring-textslist-int-x-int-y-int-width-int-height-int-space-composite-compositeparent-selectionlistener-selectlistenerlist-string-keymaplist-createcontentsdirection-createcontentsdirection)
 
-  * [**Files**](#files)
-    * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
-    * [void renameFile(String filePath, String newName)](#void-renamefilestring-filepath-string-newname)
-    * [String readFile(String filePath)](#string-readfilestring-filepath)
-    * [String readFile(File file)](#string-readfilefile-file)
-    * [String readRandomAccessFile(File file)](#string-readrandomaccessfilefile-file)
-    * [String getLastRowsFile(String filePath, int numRows)](#string-getlastrowsfilestring-filepath-int-numrows)
-    * [void recursiveDelete(String filePath)](#void-recursivedeletestring-filepath)
-    * [void emptyDirectory(String... path)](#void-emptydirectorystring-path)
-    * [boolean isEmptyDirectory(File file)](#boolean-isemptydirectoryfile-file)
+  * [**Others**](#others)
+    * []()
+    * []()
+    * []()
 
-
-* [*EnumType*](#enumtype)
+* [**EnumType**](#enumtype)
   * [CreateContentsDirection](#createcontentsdirection)
 
 ***

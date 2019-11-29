@@ -5,14 +5,33 @@
 > File [CPUMonitorCanvas.java](https://github.com/d3v4s/jaswt/blob/master/jaswt/src/jaswt/canvas/CPUMonitorCanvas.java)
 
 With the class CPUMonitorCanvas you can create a monitor to view the load average graphics.
+* [Constructs](#constructs)
+  * [CPUMonitorCanvas(Composite parent)](#cpumonitorcanvascomposite-parent)
+  * [CPUMonitorCanvas(Composite parent, int style)](#cpumonitorcanvascomposite-parent-int-style)
+  * [CPUMonitorCanvas(Composite parent, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue)
+  * [CPUMonitorCanvas(Composite parent, int style, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue-int-style)
 
-## Constructs
-* [CPUMonitorCanvas(Composite parent)](#cpumonitorcanvascomposite-parent)
-* [CPUMonitorCanvas(Composite parent, int style)](#cpumonitorcanvascomposite-parent-int-style)
-* [CPUMonitorCanvas(Composite parent, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue)
-* [CPUMonitorCanvas(Composite parent, int style, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue-int-style)
+* [Methods](#methods)
+  * [**Get and Set**](#get-and-set)
+    * [BlockingQueue&lt;Double&gt; getCpuAverageQueue()](#blockingqueuedouble-getcpuaveragequeue)
+    * [void setCpuAverageQueue(BlockingQueue&lt;Double&gt; cpuAverageQueue)](#void-setcpuaveragequeueblockingqueuedouble-cpuaveragequeue)
+    * [CPUMonitorStyle getCPUMonStyle()](#cpumonitorstyle-getcpumonstyle)
+    * [void setCPUMonStyle(CPUMonitorStyle CPUMonStyle)](#void-setcpumonstylecpumonitorstyle-cpumonstyle)
+    * [void setCPUMonStyle(int CPUMonStyle)](#void-setcpumonstyleint-cpumonstyle)
+    * [int getTimeout()](#int-gettimeout)
+    * [void setTimeout(int timeout)](#void-settimeoutint-timeout)
+    * [CLabel getInfoLabel()](#clabel-getinfolabel)
+    * [void setInfoLabel(CLabel infoLabel](#void-setinfolabelclabel-infolabel)
+  * [**Automatic**](#automatic)
+    * [void start()](#void-start)
+    * [void stop()](#void-stop)
+
+* [**Enumeration**](#enumeration)
+  * [CPUMonitorStyle](#cpumonitorstyle)
 
 ***
+
+## Constructs
 
 ### `CPUMonitorCanvas(Composite parent)`
 
@@ -75,26 +94,6 @@ This construct set the composite parent, the style and the queue.
 ***
 
 ## Methods
-
-* [**Get and Set**](#get-and-set)
-  * [BlockingQueue&lt;Double&gt; getCpuAverageQueue()](#blockingqueuedouble-getcpuaveragequeue)
-  * [void setCpuAverageQueue(BlockingQueue&lt;Double&gt; cpuAverageQueue)](#void-setcpuaveragequeueblockingqueuedouble-cpuaveragequeue)
-  * [CPUMonitorStyle getCPUMonStyle()](#cpumonitorstyle-getcpumonstyle)
-  * [void setCPUMonStyle(CPUMonitorStyle CPUMonStyle)](#void-setcpumonstylecpumonitorstyle-cpumonstyle)
-  * [void setCPUMonStyle(int CPUMonStyle)](#void-setcpumonstyleint-cpumonstyle)
-  * [int getTimeout()](#int-gettimeout)
-  * [void setTimeout(int timeout)](#void-settimeoutint-timeout)
-  * [CLabel getInfoLabel()](#clabel-getinfolabel)
-  * [void setInfoLabel(CLabel infoLabel](#void-setinfolabelclabel-infolabel)
-
-* [**Automatic**](#automatic)
-  * [void start()](#)
-  * [void stop()](#)
-
-* [**Enumeration**](#enumeration)
-  * [CPUMonitorStyle](#cpumonitorstyle)
-
-***
 
 ### Get and Set
 

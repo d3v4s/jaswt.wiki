@@ -6,13 +6,26 @@
 
 With the class ViewerColorCanvas you can create a monitor to view the load average graphics.
 
-## Constructs
-* [ViewerColorCanvas(Composite parent)](#viewercolorcanvascomposite-parent)
-* [ViewerColorCanvas(Composite parent, int style)](#viewercolorcanvascomposite-parent-int-style)
-* [ViewerColorCanvas(Composite parent, int red, int green, int blue)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue)
-* [ViewerColorCanvas(Composite parent, int red, int green, int blue, int style)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue-int-style)
+* [Constructs](#constructs)
+  * [ViewerColorCanvas(Composite parent)](#viewercolorcanvascomposite-parent)
+  * [ViewerColorCanvas(Composite parent, int style)](#viewercolorcanvascomposite-parent-int-style)
+  * [ViewerColorCanvas(Composite parent, int red, int green, int blue)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue)
+  * [ViewerColorCanvas(Composite parent, int red, int green, int blue, int style)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue-int-style)
+
+* [Methods](#methods)
+  * [**Get and Set**](#get-and-set)
+    * [int getRed()](#int-getred)
+    * [void setRed(int red)](#void-setredint-red)
+    * [int getGreen()](#int-getgreen)
+    * [void setGreen(int green)](#void-setgreenint-green)
+    * [int getBlue()](#int-getblue)
+    * [void setBlue(int blue)](#void-setblueint-red)
+  * [**Draw**](#draw)
+    * [void redraw()](#void-redraw)
 
 ***
+
+## Constructs
 
 ### `ViewerColorCanvas(Composite parent)`
 
@@ -87,19 +100,6 @@ less than 0 or are great than 255
 ***
 
 ## Methods
-
-* [**Get and Set**](#get-and-set)
-  * [int getRed()](#int-getred)
-  * [void setRed(int red)](#void-setredint-red)
-  * [int getGreen()](#int-getgreen)
-  * [void setGreen(int green)](#void-setgreenint-green)
-  * [int getBlue()](#int-getblue)
-  * [void setBlue(int blue)](#void-setblueint-red)
-
-* [**Draw**](#draw)
-  * [void redraw()](#void-redraw)
-
-***
 
 ### Get and Set
 
