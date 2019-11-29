@@ -1,17 +1,17 @@
 # Jaswt Classes
 
 * ### Core
-  * [Jaswt](core/Class-Jaswt)
+  * [Jaswt](classes/core/Class-Jaswt)
 
 * ### Canvas
-  * [CPUMonitorCanvas](canvas/Class-CPUMonitorCanvas)
-  * [ViewerColorCanvas](canvas/Class-ViewerColorCanvas)
+  * [CPUMonitorCanvas](classes/canvas/Class-CPUMonitorCanvas)
+  * [ViewerColorCanvas](classes/canvas/Class-ViewerColorCanvas)
 
 * ### Label
-  * [ViewColorLabel] view RGB color with Label
+  * [ViewColorLabel](classes/label/Class-ViewColorLabel)
 
 * ### Listener
-  * [CloserShellSelectionAdpter](listener/Class-ViewerColorCanvas)
-  * [DisablerControlSelctionAdapter](listener/Class-ViewerColorCanvas)
-  * [LuncherFileExplorerSelectionAdapter](listener/Class-ViewerColorCanvas)
-  * [LuncherSelectPathSelectionAdapter](listener/Class-ViewerColorCanvas)
+  * [CloserShellSelectionAdpter](classes/listener/Class-ViewerColorCanvas)
+  * [DisablerControlSelctionAdapter](classes/listener/Class-ViewerColorCanvas)
+  * [LuncherFileExplorerSelectionAdapter](classes/listener/Class-ViewerColorCanvas)
+  * [LuncherSelectPathSelectionAdapter](classes/listener/Class-ViewerColorCanvas)
