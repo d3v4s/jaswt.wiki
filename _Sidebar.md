@@ -20,5 +20,5 @@
 
 
 ## [Exceptions](https://github.com/d3v4s/jaswt/wiki/Exceptions)
-
-* [ParameterException](https://github.com/d3v4s/jaswt/wiki/Exceptions#parameterexception)
+* [ArgumentException](https://github.com/d3v4s/jaswt/wiki/Exceptions#argumentexception)
+* [JaswtException](https://github.com/d3v4s/jaswt/wiki/Exceptions#jaswtexception)
