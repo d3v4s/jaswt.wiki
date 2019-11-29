@@ -7,11 +7,11 @@ Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
 ## [Classes](https://github.com/d3v4s/jaswt/wiki/Classes)
 
 * ### Core
-  * [Jaswt](../Class-Jaswt)
+  * [Jaswt](Class-Jaswt)
 
 * ### Canvas
-  * [CPUMonitorCanvas](../Class-CPUMonitorCanvas)
-  * [ViewerColorCanvas](../Class-ViewerColorCanvas)
+  * [CPUMonitorCanvas](Class-CPUMonitorCanvas)
+  * [ViewerColorCanvas](Class-ViewerColorCanvas)
 
 * ### Label
   * [ViewColorLabel](https://github.com/d3v4s/jaswt/wiki/Class-ViewColorLabel)
