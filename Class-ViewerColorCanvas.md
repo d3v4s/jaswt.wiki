@@ -1,20 +1,20 @@
-# CPUMonitorCanvas
+# ViewerColorCanvas
 > Extends [`org.eclipse.swt.widgets.Canvas`](https://help.eclipse.org/neon/topic/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/Canvas.html)
 
 > Package [jaswt.canvas](https://github.com/d3v4s/jaswt/tree/master/jaswt/src/jaswt/canvas)  
-> File [CPUMonitorCanvas.java](https://github.com/d3v4s/jaswt/blob/master/jaswt/src/jaswt/canvas/CPUMonitorCanvas.java)
+> File [ViewerColorCanvas.java](https://github.com/d3v4s/jaswt/blob/master/jaswt/src/jaswt/canvas/ViewerColorCanvas.java)
 
-With the class CPUMonitorCanvas you can create a monitor to view the load average graphics.
+With the class ViewerColorCanvas you can create a monitor to view the load average graphics.
 
 ## Constructs
-* [CPUMonitorCanvas(Composite parent)](#cpumonitorcanvascomposite-parent)
-* [CPUMonitorCanvas(Composite parent, int style)](#cpumonitorcanvascomposite-parent-int-style)
-* [CPUMonitorCanvas(Composite parent, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue)
-* [CPUMonitorCanvas(Composite parent, int style, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue-int-style)
+* [ViewerColorCanvas(Composite parent)](#viewercolorcanvascomposite-parent)
+* [ViewerColorCanvas(Composite parent, int style)](#viewercolorcanvascomposite-parent-int-style)
+* [ViewerColorCanvas(Composite parent, int red, int green, int blue)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue)
+* [ViewerColorCanvas(Composite parent, int red, int green, int blue, int style)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue-int-style)
 
 ***
 
-### `CPUMonitorCanvas(Composite parent)`
+### `ViewerColorCanvas(Composite parent)`
 
 This construct set the composite parent.
 
@@ -24,10 +24,10 @@ This construct set the composite parent.
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas cpuMon = new CPUMonitorCanvas(shell);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell);
 > ```
 
-### `CPUMonitorCanvas(Composite parent, int style)`
+### `ViewerColorCanvas(Composite parent, int style)`
 
 This construct set the composite parent and the style.
 
@@ -38,39 +38,50 @@ This construct set the composite parent and the style.
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas cpuMon = new CPUMonitorCanvas(shell, SWT.NONE);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell, SWT.NONE);
 > ```
 
-### `CPUMonitorCanvas(Composite parent, BlockingQueue<Double> cpuAverageQueue)`
+### `ViewerColorCanvas(Composite parent, int red, int green, int blue)`
+> `throws ArgumentException`
 
 This construct set the composite parent, the style and the queue.
 
 **Parameters:**
 * **parent**, object `org.eclipse.swt.widgets.Composite` parent
-* **style**, _SWT_ style
-* **cpuAverageQueue**, queue for the load average
+* **red**, red color of RGB
+* **green**, green color of RGB
+* **blue**, blue color of RGB
+
+**Exceptions:**
+* **ArgumentException**, exception thrown if arguments red, green or blue are
+less than 0 or are great than 255
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> BlockingQueue<Double> queue = new ArrayBlockingQueue<Double>(100);
-> CPUMonitorCanvas cpuMon = new CPUMonitorCanvas(shell, queue);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell, 20, 255, 20);
 > ```
 
-### `CPUMonitorCanvas(Composite parent, BlockingQueue<Double> cpuAverageQueue, int style)`
+### `ViewerColorCanvas(Composite parent, int red, int green, int blue, int style)`
+> `throws ArgumentException`
 
 This construct set the composite parent, the style and the queue.
 
 **Parameters:**
 * **parent**, object `org.eclipse.swt.widgets.Composite` parent
-* **cpuAverageQueue**, queue for the load average
+* **red**, red color of RGB
+* **green**, green color of RGB
+* **blue**, blue color of RGB
 * **style**, _SWT_ style
+
+**Exceptions:**
+* **ArgumentException**, exception thrown if arguments red, green or blue are
+less than 0 or are great than 255
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> BlockingQueue<Double> queue = new ArrayBlockingQueue<Double>(100);
-> CPUMonitorCanvas cpuMon = new CPUMonitorCanvas(shell, queue, SWT.NONE);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell, 20, 255, 20, SWT.NONE);
 > ```
 
 ***
@@ -78,170 +89,139 @@ This construct set the composite parent, the style and the queue.
 ## Methods
 
 * [**Get and Set**](#get-and-set)
-  * [BlockingQueue&lt;Double&gt; getCpuAverageQueue()](#blockingqueuedouble-getcpuaveragequeue)
-  * [void setCpuAverageQueue(BlockingQueue&lt;Double&gt; cpuAverageQueue)](#void-setcpuaveragequeueblockingqueuedouble-cpuaveragequeue)
-  * [int getStyleCPUMon()](#int-getstylecpumon)
-  * [void setStyleCPUMon(int styleCPUMon)](#void-setstylecpumonint-stylecpumon)
-  * [int getTimeout()](#int-gettimeout)
-  * [void setTimeout(int timeout)](#void-settimeoutint-timeout)
-  * [CLabel getInfoLabel()](#clabel-getinfolabel)
-  * [void setInfoLabel(CLabel infoLabel](#void-setinfolabelclabel-infolabel)
+  * [int getRed()](#int-getred)
+  * [void setRed(int red)](#void-setredint-red)
+  * [int getGreen()](#int-getgreen)
+  * [void setGreen(int green)](#void-setgreenint-green)
+  * [int getBlue()](#int-getblue)
+  * [void setBlue(int blue)](#void-setblueint-red)
 
-* [**Automatic**](#automatic)
-  * [void start()](#)
-  * [void stop()](#)
+* [**Draw**](#draw)
+  * [void redraw()](#void-redraw)
 
 ***
 
 ### Get and Set
 
-#### `BlockingQueue<Double> getCpuAverageQueue()`
+#### `int getRed()`
 
-This method get the cpu average queue.
-> Default _null_
-
-**Return:**  
-Return the queue with the cpu average.
-
-> Example:
-> ```java
-> Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> BlockingQueue<Double> queue =  mon.getCpuAverageQueue();
-> ```
-
-#### `void setCpuAverageQueue(BlockingQueue<Double> cpuAverageQueue)`
-
-This method get the cpu average queue.
-
-**Parameters:**
-* **cpuAverageQueue**,cpu average queue
-
-> Example:
-> ```java
-> Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> mon.setCpuAverageQueue(new ArrayBlockingQueue<Double>());
-> ```
-
-#### `int getStyleCPUMon()`
-
-This method get the style used for CPU monitor.
-> Default _null_
+This method get the value of red color on RGB.
+> Default _0_
 
 **Return:**  
-Return the style of cpu monitor.
+Return the value of red color ono RGB.
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> int style = mon.getStyleCPUMon();
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell);
+> int red = viewerCol.getRed();
 > ```
 
-#### `void setStyleCPUMon(int styleCPUMon)`
+#### `void setRed(int red)`
+> `throws ArgumentException`
 
-This method set the style used for CPU monitor.
+This method set the value of red color on RGB.
 
 **Parameters:**
-* **styleCPUMon**, style for CPU monitor
+* **red**, value of red color on RGB
+
+**Exceptions:**
+* **ArgumentException**, exception thrown if the argument are
+less than 0 or are great than 255
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> mon.setStyleCPUMon(0);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell);
+> viewerCol.setRed(30);
 > ```
 
-#### `int getTimeout()`
+#### `int getGreen()`
 
-This method get the timeout to calculate the load average.
-> Default _1500_
+This method get the value of green color on RGB.
+> Default _0_
 
 **Return:**  
-Return the timeout to calculate the load average. Specified in ms.
+Return the value of green color ono RGB.
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> int timeout = mon.getTimeout();
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell);
+> int green = viewerCol.getGreen();
 > ```
 
-#### `void setTimeout(int timeout)`
+#### `void setGreen(int green)`
+> `throws ArgumentException`
 
-This method set the timeout to calculate the load average.
+This method set the value of green color on RGB.
 
 **Parameters:**
-* **timeout**, timeout to calculate the load average. Specified in ms.
+* **green**, value of green color on RGB
+
+**Exceptions:**
+* **ArgumentException**, exception thrown if the argument are
+less than 0 or are great than 255
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> mon.setTimeout(1000);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell);
+> viewerCol.setGreen(255);
 > ```
 
-#### `CLabel getInfoLabel()`
+#### `int getBlue()`
 
-This method get the CLabel to print the system info.
-> Default _null_
+This method get the value of blue color on RGB.
+> Default _0_
 
 **Return:**  
-Return the CLabel to print the system info.
+Return the value of blue color ono RGB.
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> CLabel label = mon.getInfoLabel();
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell);
+> int blue = viewerCol.getBlue();
 > ```
 
-#### `void setInfoLabel(CLabel infoLabel)`
+#### `void setBlue(int red)`
+> `throws ArgumentException`
 
-This method set the CLabel to print the system info.
+This method set the value of blue color on RGB.
 
 **Parameters:**
-* **infoLabel**, CLabel object to print the system info
+* **blue**, value of blue color on RGB
+
+**Exceptions:**
+* **ArgumentException**, exception thrown if argument are
+less than 0 or are great than 255
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> mon.setTimeout(1000);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell);
+> viewerCol.setBlue(30);
 > ```
 
 ***
 
-### Automatic
+### Draw
 
-#### `void start()`
+#### `void redraw()`
 
-This method start the thread to calculate the
-load average and print the graphics.  
-If you dont have setted the queue, this method
-create an istance of queue, with a capicity equals
-to the width of CPU monitor.
+> Override [`void redraw()`](https://help.eclipse.org/neon/topic/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/Control.html#redraw--)
+of [Control](https://help.eclipse.org/neon/topic/org.eclipse.platform.doc.isv/reference/api/org/eclipse/swt/widgets/Control.html)
 
-> Example:
-> ```java
-> Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> mon.start();
-> ```
-
-#### `void stop()`
-
-This method stop the thread to print the graphics.
-
-**Parameters:**
-* **infoLabel**, CLabel object to print the system info
+This method set the background color with the RGB setted,
+and redraw the canvas.
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
-> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> mon.setTimeout(1000);
+> ViewerColorCanvas viewerCol = new ViewerColorCanvas(shell, 20, 255, 20);
+> viewerCol.redraw();
 > ```
 
 ***

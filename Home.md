@@ -25,4 +25,3 @@ Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
 
 ## [Exceptions](Exceptions)
 * [ArgumentException](Exceptions#argumentexception)
-* [JaswtException](Exceptions#jaswtexception)

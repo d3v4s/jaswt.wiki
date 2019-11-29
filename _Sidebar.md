@@ -21,4 +21,3 @@
 
 ## [Exceptions](Exceptions)
 * [ArgumentException](Exceptions#argumentexception)
-* [JaswtException](Exceptions#jaswtexception)

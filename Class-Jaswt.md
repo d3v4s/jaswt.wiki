@@ -9,16 +9,22 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 
 ## Methods
 
-* [**Varius**](#varius)
-  * [void sortIgnoreCase(List&lt;String&gt; list)](#void-sortignorecaseliststring-list)
-  * [void setConf(String filePath, String param, String value, String head)](#void-setconfstring-filepath-string-param-string-value-string-head)
-  * [String getConf(String filePath, String param)](#string-getconfstring-filepath-string-param)
-  * [String getStringPath(String... path)](#string-getstringpathstring-path)
-  * [void restartApp()](#void-restartapp)
+* [**Message Box**](#message-box)
+  * [int launchMB(Shell parent, int style, String title, String message)](#int-launchmbshell-parent-int-style-string-title-string-message)
+  * [void launchMBError(Shell parent, Exception exception)](#void-launchmberrorshell-parent-exception-exception)
+  * [void launchMBError(Shell parent, Exception exception, JoggerError joggerError)](#void-launchmberrorshell-parent-exception-exception-joggererror-joggererror)
 
-* [**System**](#system)
-  * [boolean openBrowser(String URL)](#boolean-openbrowserstring-url)
-  * [boolean openFileFromOS(String... path)](#boolean-openfilefromosstring-path)
+* [**Create Contents**](#create-contents)
+  * [Map&lt;String, CLabel&gt; createLabels(String[] namesLabel, int x, int y, int width, int height, int space, Composite compositeParent, int labelStyle, CreateContentsStyle createContentsStyle)](#mapstring-clabel-createlabelsstring-nameslabel-int-x-int-y-int-width-int-height-int-space-composite-compositeparent-int-labelstyle-createcontentsstyle-createcontentsstyle)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
+  * [](#)
 
 * [**Files**](#files)
   * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
@@ -34,69 +40,73 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
 
 ***
 
-### Varius
+### Message Box
 
-#### `void sortIgnoreCase(List<String> list)`
+#### `int launchMB(Shell parent, int style, String title, String message)`
 
-This method order a String list while ignoring the difference between upper and lower case.
-
-> Example:
-> ```java
-> List<String> list = new List<String>();
-> // insert elements on list
-> Jutilas.getInstance().sortIgnoreCase(list);
-> ```
-
-#### `void setConf(String filePath, String param, String value, String head)`
-> `throws FileException`
-
-This method sets a configuration, based on key and value, and saves it to the file.  
-Use the class `java.util.Properties`.
-
-**Parameters:**
-* **filePath**, path to the file where you want to save the configurations
-* **param**, key of configuration to be save
-* **value**, value of configuration
-* **head**, header to be inserted in the file
-
-**Exceptions:**
-* **FileException**, exception thrown if an I/O error is returned while working on the file
-
-> Example:
-> ```java
-> Jutilas.getInstance().setConf("app.conf", "key", "val", "Configuration file");
-> ```
-
-#### `String getConf(String filePath, String param)`
-> `throws FileException`
-
-This method get a configuration saved in it to the file.  
-Use the class `java.util.Properties`.
+This method launch a message box.
 
 **Return:**
-Return the value of configuration required.
+Return the _SWT_ response. Example: `SWT.YES`.
 
 **Parameters:**
-* **filePath**, path to the file where have save the configurations
-* **param**, key of configuration to be get
-
-**Exceptions:**
-* **FileException**, exception thrown if an I/O error is returned while working on the file
+* **parent**, shell parent
+* **style**, _SWT_ style
+* **title**, message box title
+* **message**, message to be view
 
 > Example:
 > ```java
-> String conf = Jutilas.getInstance().getConf("app.conf", "key");
+> Shell shell = new Shell(Display.getDefault());
+> Jaswt.launchMB(shell, SWT.OK, "BEER", "I need a beer!!!");
 > ```
 
-#### `String getStringPath(String... path)`
+#### `void launchMBError(Shell parent, Exception exception)`
 
-This method create a path formatted for OS.
-
-**Return:**  
-Return the string of the path formatted for OS.
+This method launch a error message box.
 
 **Parameters:**
-* **path**, list of directory
+* **parent**, shell parent
+* **exception**, exception catched
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> Jaswt.launchMB(shell, new Exception("I need a beer!!!"));
+> ```
+
+#### `void launchMBError(Shell parent, Exception exception, JoggerError joggerError)`
+
+This method launch a error message box, and write the
+exception on log error.
+
+**Parameters:**
+* **parent**, shell parent
+* **exception**, exception catched
+* **joggerError**, object `jogger.JoggerError`
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> JoggerError jogErr = new JoggerError();
+> Jaswt.launchMB(shell, new Exception("I need a beer!!!"), jogErr);
+> ```
+
+***
+
+### Create Contents
+
+#### `Map<String, CLabel> createLabels(String[] namesLabel, int x, int y, int width, int height, int space, Composite compositeParent, int labelStyle, CreateContentsStyle createContentsStyle)`
+
+This method creates a more `org.eclipse.swt.custom.CLabel` through a loop, on
+composite parent.
+
+**Return:**  
+Return the map of `org.eclipse.swt.custom.CLabel` created.  
+The map key is the respective key of those of the arguments, the value is the _CLabel_ created.
+
+**Parameters:**
+* **namesLabel**, array of names 
 
 > Example:
 > ```java

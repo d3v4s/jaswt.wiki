@@ -43,11 +43,10 @@ This construct set the composite parent and the style.
 
 ### `CPUMonitorCanvas(Composite parent, BlockingQueue<Double> cpuAverageQueue)`
 
-This construct set the composite parent, the style and the queue.
+This construct set the composite parent and the queue.
 
 **Parameters:**
 * **parent**, object `org.eclipse.swt.widgets.Composite` parent
-* **style**, _SWT_ style
 * **cpuAverageQueue**, queue for the load average
 
 > Example:
@@ -80,8 +79,9 @@ This construct set the composite parent, the style and the queue.
 * [**Get and Set**](#get-and-set)
   * [BlockingQueue&lt;Double&gt; getCpuAverageQueue()](#blockingqueuedouble-getcpuaveragequeue)
   * [void setCpuAverageQueue(BlockingQueue&lt;Double&gt; cpuAverageQueue)](#void-setcpuaveragequeueblockingqueuedouble-cpuaveragequeue)
-  * [int getStyleCPUMon()](#int-getstylecpumon)
-  * [void setStyleCPUMon(int styleCPUMon)](#void-setstylecpumonint-stylecpumon)
+  * [CPUMonitorStyle getCPUMonStyle()](#cpumonitorstyle-getcpumonstyle)
+  * [void setCPUMonStyle(CPUMonitorStyle CPUMonStyle)](#void-setcpumonstylecpumonitorstyle-cpumonstyle)
+  * [void setCPUMonStyle(int CPUMonStyle)](#void-setcpumonstyleint-cpumonstyle)
   * [int getTimeout()](#int-gettimeout)
   * [void setTimeout(int timeout)](#void-settimeoutint-timeout)
   * [CLabel getInfoLabel()](#clabel-getinfolabel)
@@ -90,6 +90,9 @@ This construct set the composite parent, the style and the queue.
 * [**Automatic**](#automatic)
   * [void start()](#)
   * [void stop()](#)
+
+* [**Enumeration**](#enumeration)
+  * [CPUMonitorStyle](#cpumonitorstyle)
 
 ***
 
@@ -124,33 +127,50 @@ This method get the cpu average queue.
 > mon.setCpuAverageQueue(new ArrayBlockingQueue<Double>());
 > ```
 
-#### `int getStyleCPUMon()`
+#### `CPUMonitorStyle getCPUMonStyle()`
 
-This method get the style used for CPU monitor.
-> Default _null_
+This method get the style used for CPU monitor.  
+Look [CPUMonitorStyle](#cpumonitorstyle) enumeration.
+> Default `CPUMonitorStyle.CLASSIC`
 
 **Return:**  
-Return the style of cpu monitor.
+Return the cpu monitor style setted.
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
 > CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> int style = mon.getStyleCPUMon();
+> CPUMonitorStyle style = mon.getCPUMonStyle();
 > ```
 
-#### `void setStyleCPUMon(int styleCPUMon)`
+#### `void setCPUMonStyle(CPUMonitorStyle CPUMonStyle)`
 
-This method set the style used for CPU monitor.
+This method set the style used for CPU monitor.  
+Look [CPUMonitorStyle](#cpumonitorstyle) enumeration.
 
 **Parameters:**
-* **styleCPUMon**, style for CPU monitor
+* **CPUMonStyle**, style for CPU monitor
 
 > Example:
 > ```java
 > Shell shell = new Shell(Display.getDefault());
 > CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
-> mon.setStyleCPUMon(0);
+> mon.setCPUMonStyle(CPUMonitorStyle.LINE);
+> ```
+
+#### `void setCPUMonStyle(int CPUMonStyle)`
+
+This method set the style used for CPU monitor by int.  
+Look [CPUMonitorStyle](#cpumonitorstyle) enumeration.
+
+**Parameters:**
+* **CPUMonStyle**, style int for CPU monitor
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
+> mon.setCPUMonStyle(0);
 > ```
 
 #### `int getTimeout()`
@@ -243,5 +263,19 @@ This method stop the thread to print the graphics.
 > CPUMonitorCanvas mon = new CPUMonitorCanvas(shell);
 > mon.setTimeout(1000);
 > ```
+
+***
+
+### Enumeration
+
+#### `CPUMonitorStyle`
+
+This enumeration contains the styles for the
+CPU monitor.
+
+**Values:**
+* **CLASSIC**, it's classic style
+* **REVERSE**, reverse of classic style
+* **LINE**, draw only the line
 
 ***
