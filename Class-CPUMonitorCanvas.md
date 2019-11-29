@@ -76,8 +76,8 @@ This construct set the composite parent, the style and the queue.
 
 ## Methods
 
-* [***Get and Set***](#)
-  * [BlockingQueue%lt;Double&gt; getCpuAverageQueue()](#)
+* [**Get and Set**](#)
+  * [BlockingQueue&lt;Double&gt; getCpuAverageQueue()](#)
   * [void setCpuAverageQueue(BlockingQueue&lt;Double&gt; cpuAverageQueue)](#)
   * [boolean isAutomatic()](#)
   * [void setAutomatic(boolean automatic)](#)
@@ -88,7 +88,7 @@ This construct set the composite parent, the style and the queue.
   * [CLabel getInfoLabel()](#)
   * [void setInfoLabel(CLabel infoLabel](#)
 
-* [***Automatic***](#)
+* [**Automatic**](#)
   * [void start()](#)
   * [void stop()](#)
 
