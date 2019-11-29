@@ -4,7 +4,7 @@
   * [Jaswt](classes/core/Class-Jaswt)
 
 * ### Canvas
-  * [CPUMonitorCanvas](classes/canvas/Class-CPUMonitorCanvas.md)
+  * [CPUMonitorCanvas](classes/canvas/Class-CPUMonitorCanvas)
   * [ViewerColorCanvas](classes/canvas/Class-ViewerColorCanvas)
 
 * ### Label
