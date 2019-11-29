@@ -4,25 +4,25 @@ Jaswt is a Java library that contains a utils for the development of Java softwa
 
 Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
 
-## [Classes](https://github.com/d3v4s/jaswt/wiki/Classes)
+## [Classes](classes/Classes)
 
 * ### Core
-  * [Jaswt](Class-Jaswt)
+  * [Jaswt](classes/core/Class-Jaswt)
 
 * ### Canvas
-  * [CPUMonitorCanvas](Class-CPUMonitorCanvas)
-  * [ViewerColorCanvas](Class-ViewerColorCanvas)
+  * [CPUMonitorCanvas](classes/canvas/Class-CPUMonitorCanvas)
+  * [ViewerColorCanvas](classes/canvas/Class-ViewerColorCanvas)
 
 * ### Label
-  * [ViewColorLabel](https://github.com/d3v4s/jaswt/wiki/Class-ViewColorLabel)
+  * [ViewColorLabel](classes/label/Class-ViewColorLabel)
 
-* ### Listener Selection
-  * [CloserShellSelectionAdpter](https://github.com/d3v4s/jaswt/wiki/Class-CloserShellSelectionAdpter)
-  * [DisablerControlSelctionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-DisablerControlSelctionAdapter)
-  * [LuncherFileExplorerSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-LuncherFileExplorerSelectionAdapter)
-  * [LuncherSelectPathSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/Class-LuncherSelectPathSelectionAdapter)
+* ### Listener
+  * [CloserShellSelectionAdpter](classes/listener/Class-CloserShellSelectionAdpter)
+  * [DisablerControlSelctionAdapter](classes/listener/Class-DisablerControlSelctionAdapter)
+  * [LuncherFileExplorerSelectionAdapter](classes/listener/Class-LuncherFileExplorerSelectionAdapter)
+  * [LuncherSelectPathSelectionAdapter](classes/listener/Class-LuncherSelectPathSelectionAdapter)
 
 
-## [Exceptions](https://github.com/d3v4s/jaswt/wiki/Exceptions)
-* [ArgumentException](https://github.com/d3v4s/jaswt/wiki/Exceptions#argumentexception)
-* [JaswtException](https://github.com/d3v4s/jaswt/wiki/Exceptions#jaswtexception)
+## [Exceptions](Exceptions)
+* [ArgumentException](Exceptions#argumentexception)
+* [JaswtException](Exceptions#jaswtexception)

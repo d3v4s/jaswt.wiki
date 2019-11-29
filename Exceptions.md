@@ -1,7 +1,7 @@
 # Exceptions
 
-* [ArgumentException](https://github.com/d3v4s/jaswt/wiki/Exceptions#argumentexception)
-* [JaswtException](https://github.com/d3v4s/jaswt/wiki/Exceptions#jaswtexception)
+* [ArgumentException](#argumentexception)
+* [JaswtException](#jaswtexception)
 
 ## ArgumentException
 
