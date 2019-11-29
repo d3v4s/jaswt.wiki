@@ -7,38 +7,35 @@ Jutilas is the class that contains the generic functions to develop an applicati
 This class implements the singleton pattern, so to get the Jutilas instance you need to use the `getInstance()` method.
 > Example: `Jutilas.getInstance()`.
 
-## Methods
+* [**Methods**](#methods)
+  * [**Message Box**](#message-box)
+    * [int launchMB(Shell parent, int style, String title, String message)](#int-launchmbshell-parent-int-style-string-title-string-message)
+    * [void launchMBError(Shell parent, Exception exception)](#void-launchmberrorshell-parent-exception-exception)
+    * [void launchMBError(Shell parent, Exception exception, JoggerError joggerError)](#void-launchmberrorshell-parent-exception-exception-joggererror-joggererror)
 
-* [**Message Box**](#message-box)
-  * [int launchMB(Shell parent, int style, String title, String message)](#int-launchmbshell-parent-int-style-string-title-string-message)
-  * [void launchMBError(Shell parent, Exception exception)](#void-launchmberrorshell-parent-exception-exception)
-  * [void launchMBError(Shell parent, Exception exception, JoggerError joggerError)](#void-launchmberrorshell-parent-exception-exception-joggererror-joggererror)
+  * [**Create Contents**](#create-contents)
+    * [Map&lt;String, CLabel&gt; createLabels(String[] textsLabel, int x, int y, int width, int height, int space, Composite compositeParent, String[] keyMapList, int labelStyle, CreateContentsDirection createContentsDirection)](#mapstring-clabel-createlabelsstring-textslabel-int-x-int-y-int-width-int-height-int-space-composite-compositeparent-string-keymaplist-int-labelstyle-createcontentsdirection-createcontentsdirection)
+    * [Map&lt;String, Text&gt; createTexts(int x, int y, int[] width, int height, int space, Composite compositeParent, String[] keyMapList, int textStyle, CreateContentsDirection createContentsDirection)](#mapstring-text-createtextsint-x-int-y-int-width-int-height-int-space-composite-compositeparent-string-keymaplist-int-textstyle-createcontentsdirection-createcontentsdirection)
+    * [Map&lt;String, Button&gt; createButtons(String[] textsList, int x, int y, int width, int height, int space, Composite compositeParent, SelectionListener[] selectListenerList, String[] keyMapList, CreateContentsDirection createContentsDirection)](#mapstring-button-createbuttonsstring-textslist-int-x-int-y-int-width-int-height-int-space-composite-compositeparent-selectionlistener-selectlistenerlist-string-keymaplist-createcontentsdirection-createcontentsdirection)
 
-* [**Create Contents**](#create-contents)
-  * [Map&lt;String, CLabel&gt; createLabels(String[] namesLabel, int x, int y, int width, int height, int space, Composite compositeParent, int labelStyle, CreateContentsStyle createContentsStyle)](#mapstring-clabel-createlabelsstring-nameslabel-int-x-int-y-int-width-int-height-int-space-composite-compositeparent-int-labelstyle-createcontentsstyle-createcontentsstyle)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
-  * [](#)
+  * [**Files**](#files)
+    * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
+    * [void renameFile(String filePath, String newName)](#void-renamefilestring-filepath-string-newname)
+    * [String readFile(String filePath)](#string-readfilestring-filepath)
+    * [String readFile(File file)](#string-readfilefile-file)
+    * [String readRandomAccessFile(File file)](#string-readrandomaccessfilefile-file)
+    * [String getLastRowsFile(String filePath, int numRows)](#string-getlastrowsfilestring-filepath-int-numrows)
+    * [void recursiveDelete(String filePath)](#void-recursivedeletestring-filepath)
+    * [void emptyDirectory(String... path)](#void-emptydirectorystring-path)
+    * [boolean isEmptyDirectory(File file)](#boolean-isemptydirectoryfile-file)
 
-* [**Files**](#files)
-  * [void copyFile(String filePath, String toPath, CopyOption... copyOptions)](#void-copyfilestring-filepath-string-topath-copyoption-copyoptions)
-  * [void renameFile(String filePath, String newName)](#void-renamefilestring-filepath-string-newname)
-  * [String readFile(String filePath)](#string-readfilestring-filepath)
-  * [String readFile(File file)](#string-readfilefile-file)
-  * [String readRandomAccessFile(File file)](#string-readrandomaccessfilefile-file)
-  * [String getLastRowsFile(String filePath, int numRows)](#string-getlastrowsfilestring-filepath-int-numrows)
-  * [void recursiveDelete(String filePath)](#void-recursivedeletestring-filepath)
-  * [void emptyDirectory(String... path)](#void-emptydirectorystring-path)
-  * [boolean isEmptyDirectory(File file)](#boolean-isemptydirectoryfile-file)
 
+* [*EnumType*](#enumtype)
+  * [CreateContentsDirection](#createcontentsdirection)
 
 ***
+
+## Methods
 
 ### Message Box
 
@@ -96,22 +93,123 @@ exception on log error.
 
 ### Create Contents
 
-#### `Map<String, CLabel> createLabels(String[] namesLabel, int x, int y, int width, int height, int space, Composite compositeParent, int labelStyle, CreateContentsStyle createContentsStyle)`
+#### `Map<String, CLabel> createLabels(String[] textsLabel, int x, int y, int width, int height, int space, Composite compositeParent, String[] keyMapList, int labelStyle, CreateContentsDirection createContentsDirection)`
 
-This method creates a more `org.eclipse.swt.custom.CLabel` through a loop, on
+This method creates a more `org.eclipse.swt.custom.CLabel` through a _for_ loop, on
 composite parent.
 
 **Return:**  
 Return the map of `org.eclipse.swt.custom.CLabel` created.  
-The map key is the respective key of those of the arguments, the value is the _CLabel_ created.
+The map key is the respective key of key list passed in the arguments, the value is the _CLabel_ created.
 
 **Parameters:**
-* **namesLabel**, array of names 
+* **textsLabel**, text list for labels
+* **x**, x cooridinate on composite to start
+* **y**, y cooridinate on composite to start
+* **width**, width of labels
+* **height**, height of labels
+* **space**, between two labels
+* **compositeParent**, composite parent
+* **keyMapList**, key list for map to be returned
+* **labelStyle**, _SWT_ style for labels
+* **createContentsDirection**, direction to be create
+the labels. Look [CreateContentsDirection](#createcontentsdirection).
 
 > Example:
 > ```java
-> String path  = Jutilas.getInstance().getStringPath("path", "to", "file", "file.txt");
+> Shell shell = new Shell(Display.getDefault());
+> String[] txtsLbl = {"Address:", "Port:"};
+> String[] keysLbl = {"address", "port"};
+> Map<String, CLabel> labelMap = Jaswt.getInstance().createLabels(txtsLbl, 20, 30, 70, 30, 20, shell, keysLbl, SWT.NONE, createContentsDirection.VERTICAL);
 > ```
+
+#### `Map<String, Text> createTexts(int x, int y, int[] width, int height, int space, Composite compositeParent, String[] keyMapList, int textStyle, CreateContentsDirection createContentsDirection)`
+
+This method creates a more `org.eclipse.swt.widgets.Text` through a _for_ loop, on
+composite parent.
+
+**Return:**  
+Return the map of `org.eclipse.swt.widgets.Text` created.  
+The map key is the respective key of key list passed in the arguments, the value is the _Text_ created.
+
+**Parameters:**
+* **x**, x cooridinate on composite to start
+* **y**, y cooridinate on composite to start
+* **width**, width list for texts
+* **height**, height of texts
+* **space**, between two texts
+* **compositeParent**, composite parent
+* **keyMapList**, key list for map to be returned
+* **textStyle**, _SWT_ style for texts
+* **createContentsDirection**, direction to be create
+the texts. Look [CreateContentsDirection](#createcontentsdirection).
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> String[] keysTxt = {"address", "port"};
+> int[] widths = {160, 80};
+> Map<String, Text> textMap = Jaswt.getInstance().createTexts(100, 30, widths, 30, 20, shell, keysTxt, SWT.NONE, createContentsDirection.VERTICAL);
+> ```
+
+#### `Map<String, Button> createButtons(String[] textsList, int x, int y, int width, int height, int space, Composite compositeParent, SelectionListener[] selectListenerList, String[] keyMapList, CreateContentsDirection createContentsDirection)`
+
+This method creates a more `org.eclipse.swt.widgets.Button` through a _for_ loop, on
+composite parent.
+
+**Return:**  
+Return the map of `org.eclipse.swt.widgets.Button` created.  
+The map key is the respective key of key list passed in the arguments, the value is the _Button_ created.
+
+**Parameters:**
+* **textsLabel**, text list for buttons
+* **x**, x cooridinate on composite to start
+* **y**, y cooridinate on composite to start
+* **width**, width of bottuns
+* **height**, height of buttons
+* **space**, between two buttons
+* **compositeParent**, composite parent
+* **keyMapList**, key list for map to be returned
+* **labelStyle**, _SWT_ style for label
+* **createContentsDirection**, direction to be create
+the buttons. Look [CreateContentsDirection](#createcontentsdirection).
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> String[] txtBttn = {"Cancel", "Save"};
+> String[] keyBttn = {"address", "port"};
+> Map<String, Button> bttnMap = Jaswt.getInstance().createButtons(txtBttn, 50, 130, 100, 30, 20, shell, keyBttn, createContentsDirection.HORIZONTAL);
+
+
+
+
+
+***
+
+### EnumType
+
+#### CreateContentsDirection
+
+This enumeration contains the directions
+to create the contents.
+
+**Values:**
+* **HORIZONTAL**, horizontal
+* **VERTICAL**, vertical
+
+***
+
+
+
+
+
+
+
+
+
+
+
 
 #### `void restartApp()`
 > `throws IOException`
