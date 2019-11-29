@@ -4,23 +4,23 @@ Jaswt is a Java library that contains a utils for the development of Java softwa
 
 Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
 
-## [Classes](classes/Classes)
+## [Classes](Classes)
 
 * ### Core
-  * [Jaswt](classes/core/Class-Jaswt)
+  * [Jaswt](Class-Jaswt)
 
 * ### Canvas
-  * [CPUMonitorCanvas](classes/canvas/Class-CPUMonitorCanvas)
-  * [ViewerColorCanvas](classes/canvas/Class-ViewerColorCanvas)
+  * [CPUMonitorCanvas](Class-CPUMonitorCanvas)
+  * [ViewerColorCanvas](Class-ViewerColorCanvas)
 
 * ### Label
-  * [ViewColorLabel](classes/label/Class-ViewColorLabel)
+  * [ViewColorLabel](Class-ViewColorLabel)
 
 * ### Listener
-  * [CloserShellSelectionAdpter](classes/listener/Class-CloserShellSelectionAdpter)
-  * [DisablerControlSelctionAdapter](classes/listener/Class-DisablerControlSelctionAdapter)
-  * [LuncherFileExplorerSelectionAdapter](classes/listener/Class-LuncherFileExplorerSelectionAdapter)
-  * [LuncherSelectPathSelectionAdapter](classes/listener/Class-LuncherSelectPathSelectionAdapter)
+  * [CloserShellSelectionAdpter](Class-CloserShellSelectionAdpter)
+  * [DisablerControlSelctionAdapter](Class-DisablerControlSelctionAdapter)
+  * [LuncherFileExplorerSelectionAdapter](Class-LuncherFileExplorerSelectionAdapter)
+  * [LuncherSelectPathSelectionAdapter](Class-LuncherSelectPathSelectionAdapter)
 
 
 ## [Exceptions](Exceptions)

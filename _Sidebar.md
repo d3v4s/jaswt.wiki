@@ -1,24 +1,24 @@
 # [Home](https://github.com/d3v4s/jaswt/wiki)
 
-## [Classes](https://github.com/d3v4s/jaswt/wiki/classes/Classes)
+## [Classes](Classes)
 
 #### Core
-* [Jaswt](https://github.com/d3v4s/jaswt/wiki/classes/core/Class-Jaswt)
+* [Jaswt](Class-Jaswt)
 
 #### Canvas
-* [CPUMonitorCanvas](https://github.com/d3v4s/jaswt/wiki/classes/canvas/Class-CPUMonitorCanvas)
-* [ViewerColorCanvas](https://github.com/d3v4s/jaswt/wiki/Class-ViewerColorCanvas)
+* [CPUMonitorCanvas](Class-CPUMonitorCanvas)
+* [ViewerColorCanvas](Class-ViewerColorCanvas)
 
 #### Label
-* [ViewColorLabel](https://github.com/d3v4s/jaswt/wiki/classes/canvas/Class-ViewColorLabel)
+* [ViewColorLabel](Class-ViewColorLabel)
 
 #### Listener Selection
-* [CloserShellSelectionAdpter](https://github.com/d3v4s/jaswt/wiki/classes/listener/Class-CloserShellSelectionAdpter)
-* [DisablerControlSelctionAdapter](https://github.com/d3v4s/jaswt/wiki/classes/listener/Class-DisablerControlSelctionAdapter)
-* [LuncherFileExplorerSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/classes/listener/Class-LuncherFileExplorerSelectionAdapter)
-* [LuncherSelectPathSelectionAdapter](https://github.com/d3v4s/jaswt/wiki/classes/listener/Class-LuncherSelectPathSelectionAdapter)
+* [CloserShellSelectionAdpter](Class-CloserShellSelectionAdpter)
+* [DisablerControlSelctionAdapter](Class-DisablerControlSelctionAdapter)
+* [LuncherFileExplorerSelectionAdapter](Class-LuncherFileExplorerSelectionAdapter)
+* [LuncherSelectPathSelectionAdapter](Class-LuncherSelectPathSelectionAdapter)
 
 
-## [Exceptions](https://github.com/d3v4s/jaswt/wiki/Exceptions)
-* [ArgumentException](https://github.com/d3v4s/jaswt/wiki/Exceptions#argumentexception)
-* [JaswtException](https://github.com/d3v4s/jaswt/wiki/Exceptions#jaswtexception)
+## [Exceptions](Exceptions)
+* [ArgumentException](Exceptions#argumentexception)
+* [JaswtException](Exceptions#jaswtexception)
