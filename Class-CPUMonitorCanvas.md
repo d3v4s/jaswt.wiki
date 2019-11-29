@@ -5,13 +5,13 @@
 > File [CPUMonitorCanvas.java](https://github.com/d3v4s/jaswt/blob/master/jaswt/src/jaswt/canvas/CPUMonitorCanvas.java)
 
 With the class CPUMonitorCanvas you can create a monitor to view the load average graphics.
-* [Constructs](#constructs)
+* [**Constructs**](#constructs)
   * [CPUMonitorCanvas(Composite parent)](#cpumonitorcanvascomposite-parent)
   * [CPUMonitorCanvas(Composite parent, int style)](#cpumonitorcanvascomposite-parent-int-style)
   * [CPUMonitorCanvas(Composite parent, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue)
   * [CPUMonitorCanvas(Composite parent, int style, BlockingQueue<Double> cpuAverageQueue)](#cpumonitorcanvascomposite-parent-blockingqueuedouble-cpuaveragequeue-int-style)
 
-* [Methods](#methods)
+* [**Methods**](#methods)
   * [**Get and Set**](#get-and-set)
     * [BlockingQueue&lt;Double&gt; getCpuAverageQueue()](#blockingqueuedouble-getcpuaveragequeue)
     * [void setCpuAverageQueue(BlockingQueue&lt;Double&gt; cpuAverageQueue)](#void-setcpuaveragequeueblockingqueuedouble-cpuaveragequeue)

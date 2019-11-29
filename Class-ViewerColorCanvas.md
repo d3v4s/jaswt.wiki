@@ -6,13 +6,13 @@
 
 With the class ViewerColorCanvas you can create a monitor to view the load average graphics.
 
-* [Constructs](#constructs)
+* [**Constructs**](#constructs)
   * [ViewerColorCanvas(Composite parent)](#viewercolorcanvascomposite-parent)
   * [ViewerColorCanvas(Composite parent, int style)](#viewercolorcanvascomposite-parent-int-style)
   * [ViewerColorCanvas(Composite parent, int red, int green, int blue)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue)
   * [ViewerColorCanvas(Composite parent, int red, int green, int blue, int style)](#viewercolorcanvascomposite-parent-int-red-int-green-int-blue-int-style)
 
-* [Methods](#methods)
+* [**Methods**](#methods)
   * [**Get and Set**](#get-and-set)
     * [int getRed()](#int-getred)
     * [void setRed(int red)](#void-setredint-red)
