@@ -4,7 +4,7 @@
 > Package [jaswt.canvas](https://github.com/d3v4s/jaswt/tree/master/jaswt/src/jaswt/canvas)  
 > File [ViewerColorCanvas.java](https://github.com/d3v4s/jaswt/blob/master/jaswt/src/jaswt/canvas/ViewerColorCanvas.java)
 
-With the class ViewerColorCanvas you can create a monitor to view the load average graphics.
+With the class ViewerColorCanvas you can create canvas to view the RGB color.
 
 * [**Constructs**](#constructs)
   * [ViewerColorCanvas(Composite parent)](#viewercolorcanvascomposite-parent)
@@ -57,7 +57,7 @@ This construct set the composite parent and the style.
 ### `ViewerColorCanvas(Composite parent, int red, int green, int blue)`
 > `throws ArgumentException`
 
-This construct set the composite parent, the style and the queue.
+This construct set the composite parent and the RGB color.
 
 **Parameters:**
 * **parent**, object `org.eclipse.swt.widgets.Composite` parent
@@ -78,7 +78,7 @@ less than 0 or are great than 255
 ### `ViewerColorCanvas(Composite parent, int red, int green, int blue, int style)`
 > `throws ArgumentException`
 
-This construct set the composite parent, the style and the queue.
+This construct set the composite parent, the style and the RGB color.
 
 **Parameters:**
 * **parent**, object `org.eclipse.swt.widgets.Composite` parent
@@ -109,7 +109,7 @@ This method get the value of red color on RGB.
 > Default _0_
 
 **Return:**  
-Return the value of red color ono RGB.
+Return the value of red color on RGB.
 
 > Example:
 > ```java
@@ -143,7 +143,7 @@ This method get the value of green color on RGB.
 > Default _0_
 
 **Return:**  
-Return the value of green color ono RGB.
+Return the value of green color on RGB.
 
 > Example:
 > ```java
@@ -177,7 +177,7 @@ This method get the value of blue color on RGB.
 > Default _0_
 
 **Return:**  
-Return the value of blue color ono RGB.
+Return the value of blue color on RGB.
 
 > Example:
 > ```java

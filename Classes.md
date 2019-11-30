@@ -8,7 +8,7 @@
   * [ViewerColorCanvas](Class-ViewerColorCanvas)
 
 * ### Label
-  * [ViewColorLabel](classes/label/Class-ViewColorLabel)
+  * [ViewColorLabel](Class-ViewColorLabel)
 
 * ### Listener
   * [CloserShellSelectionAdpter](Class-CloserShellSelectionAdpter)
