@@ -19,9 +19,9 @@ This class implements the singleton pattern, so to get the Jutilas instance you 
     * [Map&lt;String, Button&gt; createButtons(String[] textsList, int x, int y, int width, int height, int space, Composite compositeParent, SelectionListener[] selectListenerList, String[] keyMapList, CreateContentsDirection createContentsDirection)](#mapstring-button-createbuttonsstring-textslist-int-x-int-y-int-width-int-height-int-space-composite-compositeparent-selectionlistener-selectlistenerlist-string-keymaplist-createcontentsdirection-createcontentsdirection)
 
   * [**Others**](#others)
-    * []()
-    * []()
-    * []()
+    * [void centerWindow(Shell shell)](#void-centerwindowshell-shell)
+    * [String launchDirectoryDialog(Shell shell, String pathStart)](#string-launchdirectorydialogshell-shell-string-pathstart)
+    * [String launchFileDialog(Shell shell, String pathStart)](#string-launchfiledialogshell-shell-string-pathstart)
 
 * [**EnumType**](#enumtype)
   * [CreateContentsDirection](#createcontentsdirection)
