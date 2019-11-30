@@ -2,7 +2,7 @@
 
 ## [Classes](Classes)
 
-#### Core
+#### Utils
 * [Jaswt](Class-Jaswt)
 
 #### Canvas

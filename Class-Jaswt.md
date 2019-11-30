@@ -173,16 +173,70 @@ the buttons. Look [CreateContentsDirection](#createcontentsdirection).
 > String[] txtBttn = {"Cancel", "Save"};
 > String[] keyBttn = {"address", "port"};
 > Map<String, Button> bttnMap = Jaswt.getInstance().createButtons(txtBttn, 50, 130, 100, 30, 20, shell, keyBttn, createContentsDirection.HORIZONTAL);
+> ```
 
+***
 
+### Others
 
+#### `void centerWindow(Shell shell)`
 
+This method center the shell on screen.  
+The advice is to call this method only after setting the shell size.
+
+**Parameters:**
+* **shell**, `org.eclipse.swt.widgets.Shell` to be centered
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> shell.setSize(200, 300);
+> Jaswt.getInstance().centerWindow(shell);
+> ```
+
+#### `String launchDirectoryDialog(Shell shell, String pathStart)`
+
+This method open a OS window to select a foler.
+
+**Return:**  
+The path of folder selcted.
+
+**Parameters:**
+* **shell**, `org.eclipse.swt.widgets.Shell` parent
+* **pathStart**, path to bo opened in the directory dialog.
+If you pass _null_, the path is automatically setted on path
+of user home.
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> String dirPath = Jaswt.getInstance().launchDirectoryDialog(shell, "/path/to/start");
+> ```
+
+#### `String launchFileDialog(Shell shell, String pathStart)`
+
+This method open a OS window to select a file.
+
+**Return:**  
+The path of file selcted.
+
+**Parameters:**
+* **shell**, `org.eclipse.swt.widgets.Shell` parent
+* **pathStart**, path to bo opened in the file dialog.
+If you pass _null_, the path is automatically setted on path
+of user home.
+
+> Example:
+> ```java
+> Shell shell = new Shell(Display.getDefault());
+> String filePath = Jaswt.getInstance().launchFileDialog(shell, "/path/to/start");
+> ```
 
 ***
 
 ### EnumType
 
-#### CreateContentsDirection
+#### `CreateContentsDirection`
 
 This enumeration contains the directions
 to create the contents.
@@ -190,236 +244,5 @@ to create the contents.
 **Values:**
 * **HORIZONTAL**, horizontal
 * **VERTICAL**, vertical
-
-***
-
-
-
-
-
-
-
-
-
-
-
-
-#### `void restartApp()`
-> `throws IOException`
-
-This method restart the java application.  
-Use the class `java.util.Properties`.
-
-**Exceptions:**
-* **IOException**, exception thrown if an I/O error is returned while restart the app
-
-> Example:
-> ```java
-> Jutilas.getInstance().restartApp();
-> ```
-
-***
-
-### System
-
-#### `boolean openBrowser(String URL)`
-> `throws IOException, URISyntaxException`
-
-This method opens the default browser of the operating system, which will load the _URL_ passed as an argument.
-
-**Return:**  
-Return true if success, false if `java.awt.Desktop` is not supported.
-
-**Parameters:**
-* **URL**, url to be open in browser
-
-**Exceptions:**
-* **URISyntaxException**, exception thrown if past url syntax is not correct
-* **IOException**, exception thrown if the call to the operating system returns an input/output error
-
-> Example:
-> ```java
-> Jutilas.getInstance().openBrowser("https://github.com/d3v4s");
-> ```
-
-#### `boolean openFileFromOS(String... path)`
-> `throws IOException`
-
-This method opens the default application of the operating system, for open the file passed.
-
-**Return:**  
-Return true if success, false if `java.awt.Desktop` is not supported.
-
-**Parameters:**
-* **path**, path to file to be opened
-
-**Exceptions:**
-* **IOException**, exception thrown if the call to the operating system returns an input/output error
-
-> Example:
-> ```java
-> Jutilas.getInstance().openFileFromOS("my", "dir", "file.txt"); // open the file editor
-> ```
-
-***
-
-### File
-
-#### `void copyFile(String filePath, String toPath, CopyOption... copyOptions)`
-> `throws FileException`
-
-This method copy a file.
-
-**Parameters:**
-* **filePath**, path to file to be copied
-* **toPath**, path where to copy the file
-* **copyOptions***, copy options to pass to the function `Files.copy()`
-
-**Exceptions:**
-* **FileException**, exception thrown if the copy of the file returns a I/O errors
-
-> Example:
-> ```java
-> Jutilas.getInstance().copyFile("path/from/file.txt", "path/to/file.txt");
-> ```
-
-#### `void renameFile(String filePath, String newName)`
-> `throws FileException`
-
-This method rename a file.
-
-**Parameters:**
-* **filePath**, path to file to be renamed
-* **newName**, new file name
-
-**Exceptions:**
-* **FileException**, exception thrown if the raname of the file returns a I/O errors
-
-> Example:
-> ```java
-> Jutilas.getInstance().renameFile("my/dir/file.txt", "new_name.txt");
-> ```
-
-#### `String readFile(String filePath)`
-> `throws FileException`
-
-This method read a file.
-
-**Return:**  
-Return a String containing the read text.
-
-**Parameters:**
-* **filePath**, path to file to be read
-
-**Exceptions:**
-* **FileException**, exception thrown if reading the file returns a I/O errors
-
-> Example:
-> ```java
-> String txt = Jutilas.getInstance().readFile("my/dir/file.txt");
-> ```
-
-#### `String readFile(File file)`
-> `throws FileException`
-
-This method read a file.
-
-**Return:**  
-Return a String containing the read text.
-
-**Parameters:**
-* **file**, file to be read
-
-**Exceptions:**
-* **FileException**, exception thrown if reading the file returns a I/O errors
-
-> Example:
-> ```java
-> File file = new File("path/to/file.txt");
-> String txt = Jutilas.getInstance().readFile(file);
-> ```
-
-#### `String readRandomAccessFile(File file)`
-> `throws FileException`
-
-This method read a file using the `java.io.RandomAccessFile` class.
-
-**Return:**  
-Return a String containing the read text.
-
-**Parameters:**
-* **file**, file to be read
-
-**Exceptions:**
-* **FileException**, exception thrown if reading the file returns a I/O errors
-
-> Example:
-> ```java
-> File file = new File("path/to/file.txt");
-> String txt = Jutilas.getInstance().readRandomAccessFile(file);
-> ```
-
-#### `String getLastRowsFile(String filePath, int numRows)`
-> `throws FileException`
-
-This method read the last row of file, using the `java.io.RandomAccessFile` class.
-
-**Return:**  
-Return a String containing the last row of file.
-
-**Parameters:**
-* **filePath**, path to file to be read
-* **numRows**, number of last rows to be read
-
-**Exceptions:**
-* **FileException**, exception thrown if reading the file returns a I/O errors
-
-> Example:
-> ```java
-> String txt = Jutilas.getInstance().getLastRowsFile("path/to/file.txt", 50);
-> ```
-
-#### `void recursiveDelete(String filePath)`
-
-This method delete files, instead if a directory recursively deletes all the files and directories inside it.
-
-**Return:**  
-Return a String containing the last row of file.
-
-**Parameters:**
-* **filePath**, path to file to be deleted
-
-> Example:
-> ```java
-> Jutilas.getInstance().recursiveDelete("path/to/dir");
-> ```
-
-#### `void emptyDirectory(String... path)`
-> `throws FileException`
-
-This method delete all files and directories,inside the directory path passed.
-
-**Parameters:**
-* **path**, path to directory to be empty
-
-> Example:
-> ```java
-> Jutilas.getInstance().emptyDirectory("path/to/dir");
-> ```
-
-#### `boolean isEmptyDirectory(File file)`
-
-This method check if the directory is empty.
-
-**Return:**  
-Return true if the directory is empty, otherwise false.
-
-**Parameters:**
-* **file**, file to be checked
-
-> Example:
-> ```java
-> Jutilas.getInstance().isEmptyDirectory("path/to/dir");
-> ```
 
 ***

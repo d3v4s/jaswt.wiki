@@ -6,7 +6,7 @@ Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
 
 ## [Classes](Classes)
 
-* ### Core
+* ### Utils
   * [Jaswt](Class-Jaswt)
 
 * ### Canvas
