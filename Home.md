@@ -18,9 +18,9 @@ Download [releases](https://github.com/d3v4s/jaswt/releases)
 
 * ### Listener
   * [CloserShellSelectionAdpter](Class-CloserShellSelectionAdpter)
-  * [DisablerControlSelctionAdapter](Class-DisablerControlSelctionAdapter)
+  * [DisablerControlsSelctionAdapter](Class-DisablerControlsSelctionAdapter)
   * [LauncherSelectFileSelectionAdapter](Class-LauncherSelectFileSelectionAdapter)
-  * [LuncherSelectPathSelectionAdapter](Class-LuncherSelectPathSelectionAdapter)
+  * [LauncherSelectPathSelectionAdapter](Class-LauncherSelectPathSelectionAdapter)
   * [OpenerFileFromOSSelectionAdapter](Class-OpenerFileFromOSSelectionAdapter)
 
 

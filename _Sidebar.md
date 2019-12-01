@@ -14,9 +14,9 @@
 
 #### Listener Selection
 * [CloserShellSelectionAdpter](Class-CloserShellSelectionAdpter)
-* [DisablerControlSelctionAdapter](Class-DisablerControlSelctionAdapter)
+* [DisablerControlsSelctionAdapter](Class-DisablerControlsSelctionAdapter)
 * [LauncherSelectFileSelectionAdapter](Class-LauncherSelectFileSelectionAdapter)
-* [LuncherSelectPathSelectionAdapter](Class-LuncherSelectPathSelectionAdapter)
+* [LauncherSelectPathSelectionAdapter](Class-LauncherSelectPathSelectionAdapter)
 * [OpenerFileFromOSSelectionAdapter](Class-OpenerFileFromOSSelectionAdapter)
 
 
