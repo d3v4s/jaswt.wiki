@@ -2,7 +2,7 @@
 
 Jaswt is a Java library that contains a utils for the development of Java software using Eclipse's SWT graphics library.
 
-Download ~~[releases](https://github.com/d3v4s/jaswt/releases)~~.
+Download [releases](https://github.com/d3v4s/jaswt/releases)
 
 ## [Classes](Classes)
 

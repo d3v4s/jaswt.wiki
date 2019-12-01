@@ -22,3 +22,8 @@
 
 ## [Exceptions](Exceptions)
 * [ArgumentException](Exceptions#argumentexception)
+
+***
+
+# Downloads
+* [Releases](https://github.com/d3v4s/jaswt/releases)
