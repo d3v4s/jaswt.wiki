@@ -10,13 +10,14 @@
 * [ViewerColorCanvas](Class-ViewerColorCanvas)
 
 #### Label
-* [ViewColorLabel](Class-ViewColorLabel)
+* [ViewerColorLabel](Class-ViewerColorLabel)
 
 #### Listener Selection
 * [CloserShellSelectionAdpter](Class-CloserShellSelectionAdpter)
 * [DisablerControlSelctionAdapter](Class-DisablerControlSelctionAdapter)
-* [LuncherFileExplorerSelectionAdapter](Class-LuncherFileExplorerSelectionAdapter)
+* [LauncherSelectFileSelectionAdapter](Class-LauncherSelectFileSelectionAdapter)
 * [LuncherSelectPathSelectionAdapter](Class-LuncherSelectPathSelectionAdapter)
+* [OpenerFileFromOSSelectionAdapter](Class-OpenerFileFromOSSelectionAdapter)
 
 
 ## [Exceptions](Exceptions)
